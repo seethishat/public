@@ -1,9 +1,9 @@
 # Public
 
-## My Public Age Encryption Key
+## Use [age](https://age-encryption.org/) to encrypt a file to my SSH key
 
 ```console
-age1x6xa2agttdw2ejldtun9fgx2xwlen45h96uc8ef2g6avtggdc3gqrzywl2
+$ age -a -R /path/to/my/public/SSH/key plain.txt > encrypted.txt
 ```
 
 ## My Public SSH Key
